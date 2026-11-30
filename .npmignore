@@ -1,6 +1,8 @@
 # ignore folders
+/build
 /config
 /demo
+/doc
 /resources
 /src
 /tests
