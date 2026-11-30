@@ -18,6 +18,10 @@ dwv-simplistic is not certified for diagnostic use. Released under GNU GPL-3.0 l
  - `install`: install dependencies
  - `start`: serve at localhost:8080 with live reload
  - `lint`: lint js code
+ - `test`: run the unit tests
+ - `test-ci`: run the unit tests with a coverage report (in `build/coverage/`)
+ - `build`: build the library bundle (in `dist/`)
+ - `build-demo`: build the demo site (in `build/demo/`)
 
 ## Steps to run the viewer from scratch
 
