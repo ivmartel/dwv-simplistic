@@ -163,10 +163,11 @@ src/
     modal.js          modal dialog
     snackbar.js       transient message (service errors, shown by startApp)
     tagsService.js    TagsService: DICOM tags logic and state store
-                      (instance numbers, meta flattening), same design
+                      (merge ids, meta flattening), same design
                       as AnnotationService
     tagsTable.js      TagsTable: DICOM tags modal renderer of the
-                      TagsService state (instance slider and tags table)
+                      TagsService state (merge id slider, search and
+                      tags table)
     icons.js          inline SVG icons and button helpers
   theme/              light/dark/blue/pink + common CSS (Material 3 color roles,
                       see doc/design/theme.md)
