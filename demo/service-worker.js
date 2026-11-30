@@ -5,16 +5,22 @@ const CACHE_NAME = 'dwv-simplistic-cache_v0.11.0-beta.0';
 const urlsToCache = [
   './',
   './index.html',
+  './manifest.json',
+  './license.txt',
+  './readme.md',
   // js
   './register-sw.js',
   './dist/dwvsimplistic.min.js',
   './dist/dwvsimplistic.min.js.map',
+  './dist/dwvsimplistic.min.js.LICENSE.txt',
   // images
+  './favicon.ico',
   './assets/icons/icon-16.png',
   './assets/icons/icon-32.png',
   './assets/icons/icon-64.png',
   './assets/icons/icon-128.png',
   './assets/icons/icon-256.png',
+  './assets/icons/icon-512.png',
   './assets/help/double_tap.png',
   './assets/help/tap_and_hold.png',
   './assets/help/tap.png',
